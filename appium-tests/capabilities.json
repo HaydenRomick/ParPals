@@ -1,0 +1,9 @@
+{
+    "platformName": "iOS",
+    "appium:platformVersion": "18.0",
+    "appium:deviceName": "iPhone 16 Pro",
+    "appium:automationName": "xcuitest",
+    "appium:bundleId": "deda.ParPals",
+    "appium:noReset": true,
+    "appium:connectHardwareKeyboard": true
+  }
